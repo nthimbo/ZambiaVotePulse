@@ -1,0 +1,40 @@
+{
+  "candidates": [
+    {
+      "name": "Candidate A",
+      "aliases": [
+        "Cand A",
+        "A"
+      ],
+      "party": "Party Alpha",
+      "hashtags": [
+        "#CandidateA",
+        "#PartyAlpha"
+      ]
+    },
+    {
+      "name": "Candidate B",
+      "aliases": [
+        "Cand B",
+        "B"
+      ],
+      "party": "Party Beta",
+      "hashtags": [
+        "#CandidateB",
+        "#PartyBeta"
+      ]
+    },
+    {
+      "name": "Candidate C",
+      "aliases": [
+        "Cand C",
+        "C"
+      ],
+      "party": "Party Gamma",
+      "hashtags": [
+        "#CandidateC",
+        "#PartyGamma"
+      ]
+    }
+  ]
+}

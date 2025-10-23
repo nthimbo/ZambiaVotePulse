@@ -1,0 +1,208 @@
+candidate,source,week_start,headline
+Candidate A,news,2025-07-03,Editorial: Can Candidate C sustain growth?
+Candidate A,news,2025-07-03,Candidate C gains momentum after debate
+Candidate A,news,2025-07-03,Editorial: Can Candidate C sustain growth?
+Candidate A,news,2025-07-03,Editorial: Can Candidate C sustain growth?
+Candidate B,news,2025-07-03,Debate sparks social media buzz for Candidate B
+Candidate B,news,2025-07-03,Editorial: Can Candidate C sustain growth?
+Candidate B,news,2025-07-03,Candidate B criticized for policy delays
+Candidate C,news,2025-07-03,Candidate B criticized for policy delays
+Candidate C,news,2025-07-03,Analysts praise transparency push by Candidate A
+Candidate C,news,2025-07-03,Analysts praise transparency push by Candidate A
+Candidate C,news,2025-07-03,Candidate C gains momentum after debate
+Candidate A,news,2025-07-10,Editorial: Can Candidate C sustain growth?
+Candidate A,news,2025-07-10,Candidate C gains momentum after debate
+Candidate A,news,2025-07-10,Candidate A promises economic reforms in Lusaka rally
+Candidate A,news,2025-07-10,Candidate B criticized for policy delays
+Candidate B,news,2025-07-10,Candidate C gains momentum after debate
+Candidate B,news,2025-07-10,Analysts praise transparency push by Candidate A
+Candidate B,news,2025-07-10,Candidate C gains momentum after debate
+Candidate C,news,2025-07-10,Candidate B criticized for policy delays
+Candidate C,news,2025-07-10,Debate sparks social media buzz for Candidate B
+Candidate C,news,2025-07-10,Editorial: Can Candidate C sustain growth?
+Candidate A,news,2025-07-17,Candidate B criticized for policy delays
+Candidate A,news,2025-07-17,Editorial: Can Candidate C sustain growth?
+Candidate A,news,2025-07-17,Analysts praise transparency push by Candidate A
+Candidate A,news,2025-07-17,Analysts praise transparency push by Candidate A
+Candidate A,news,2025-07-17,Editorial: Can Candidate C sustain growth?
+Candidate B,news,2025-07-17,Candidate B criticized for policy delays
+Candidate B,news,2025-07-17,Candidate C gains momentum after debate
+Candidate B,news,2025-07-17,Candidate B criticized for policy delays
+Candidate B,news,2025-07-17,Candidate B criticized for policy delays
+Candidate B,news,2025-07-17,Editorial: Can Candidate C sustain growth?
+Candidate B,news,2025-07-17,Debate sparks social media buzz for Candidate B
+Candidate C,news,2025-07-17,Editorial: Can Candidate C sustain growth?
+Candidate C,news,2025-07-17,Debate sparks social media buzz for Candidate B
+Candidate C,news,2025-07-17,Analysts praise transparency push by Candidate A
+Candidate C,news,2025-07-17,Debate sparks social media buzz for Candidate B
+Candidate C,news,2025-07-17,Analysts praise transparency push by Candidate A
+Candidate A,news,2025-07-24,Candidate B criticized for policy delays
+Candidate A,news,2025-07-24,Candidate B criticized for policy delays
+Candidate A,news,2025-07-24,Debate sparks social media buzz for Candidate B
+Candidate A,news,2025-07-24,Analysts praise transparency push by Candidate A
+Candidate A,news,2025-07-24,Candidate A promises economic reforms in Lusaka rally
+Candidate B,news,2025-07-24,Candidate A promises economic reforms in Lusaka rally
+Candidate B,news,2025-07-24,Candidate B criticized for policy delays
+Candidate B,news,2025-07-24,Editorial: Can Candidate C sustain growth?
+Candidate C,news,2025-07-24,Editorial: Can Candidate C sustain growth?
+Candidate C,news,2025-07-24,Analysts praise transparency push by Candidate A
+Candidate C,news,2025-07-24,Debate sparks social media buzz for Candidate B
+Candidate C,news,2025-07-24,Candidate A promises economic reforms in Lusaka rally
+Candidate A,news,2025-07-31,Analysts praise transparency push by Candidate A
+Candidate A,news,2025-07-31,Debate sparks social media buzz for Candidate B
+Candidate A,news,2025-07-31,Analysts praise transparency push by Candidate A
+Candidate A,news,2025-07-31,Debate sparks social media buzz for Candidate B
+Candidate A,news,2025-07-31,Candidate C gains momentum after debate
+Candidate A,news,2025-07-31,Debate sparks social media buzz for Candidate B
+Candidate B,news,2025-07-31,Editorial: Can Candidate C sustain growth?
+Candidate B,news,2025-07-31,Editorial: Can Candidate C sustain growth?
+Candidate B,news,2025-07-31,Candidate A promises economic reforms in Lusaka rally
+Candidate C,news,2025-07-31,Editorial: Can Candidate C sustain growth?
+Candidate C,news,2025-07-31,Candidate C gains momentum after debate
+Candidate C,news,2025-07-31,Candidate A promises economic reforms in Lusaka rally
+Candidate C,news,2025-07-31,Candidate C gains momentum after debate
+Candidate C,news,2025-07-31,Analysts praise transparency push by Candidate A
+Candidate A,news,2025-08-07,Analysts praise transparency push by Candidate A
+Candidate A,news,2025-08-07,Candidate A promises economic reforms in Lusaka rally
+Candidate A,news,2025-08-07,Editorial: Can Candidate C sustain growth?
+Candidate A,news,2025-08-07,Editorial: Can Candidate C sustain growth?
+Candidate B,news,2025-08-07,Debate sparks social media buzz for Candidate B
+Candidate B,news,2025-08-07,Candidate B criticized for policy delays
+Candidate B,news,2025-08-07,Debate sparks social media buzz for Candidate B
+Candidate B,news,2025-08-07,Candidate A promises economic reforms in Lusaka rally
+Candidate B,news,2025-08-07,Editorial: Can Candidate C sustain growth?
+Candidate C,news,2025-08-07,Editorial: Can Candidate C sustain growth?
+Candidate C,news,2025-08-07,Debate sparks social media buzz for Candidate B
+Candidate C,news,2025-08-07,Debate sparks social media buzz for Candidate B
+Candidate C,news,2025-08-07,Candidate B criticized for policy delays
+Candidate C,news,2025-08-07,Candidate B criticized for policy delays
+Candidate A,news,2025-08-14,Candidate B criticized for policy delays
+Candidate A,news,2025-08-14,Debate sparks social media buzz for Candidate B
+Candidate A,news,2025-08-14,Debate sparks social media buzz for Candidate B
+Candidate A,news,2025-08-14,Candidate A promises economic reforms in Lusaka rally
+Candidate A,news,2025-08-14,Debate sparks social media buzz for Candidate B
+Candidate B,news,2025-08-14,Analysts praise transparency push by Candidate A
+Candidate B,news,2025-08-14,Candidate A promises economic reforms in Lusaka rally
+Candidate B,news,2025-08-14,Candidate A promises economic reforms in Lusaka rally
+Candidate B,news,2025-08-14,Candidate C gains momentum after debate
+Candidate B,news,2025-08-14,Candidate C gains momentum after debate
+Candidate C,news,2025-08-14,Candidate A promises economic reforms in Lusaka rally
+Candidate C,news,2025-08-14,Candidate B criticized for policy delays
+Candidate C,news,2025-08-14,Debate sparks social media buzz for Candidate B
+Candidate C,news,2025-08-14,Candidate A promises economic reforms in Lusaka rally
+Candidate A,news,2025-08-21,Editorial: Can Candidate C sustain growth?
+Candidate A,news,2025-08-21,Analysts praise transparency push by Candidate A
+Candidate A,news,2025-08-21,Candidate A promises economic reforms in Lusaka rally
+Candidate B,news,2025-08-21,Candidate B criticized for policy delays
+Candidate B,news,2025-08-21,Editorial: Can Candidate C sustain growth?
+Candidate B,news,2025-08-21,Analysts praise transparency push by Candidate A
+Candidate B,news,2025-08-21,Debate sparks social media buzz for Candidate B
+Candidate C,news,2025-08-21,Candidate C gains momentum after debate
+Candidate C,news,2025-08-21,Debate sparks social media buzz for Candidate B
+Candidate C,news,2025-08-21,Debate sparks social media buzz for Candidate B
+Candidate C,news,2025-08-21,Analysts praise transparency push by Candidate A
+Candidate A,news,2025-08-28,Debate sparks social media buzz for Candidate B
+Candidate A,news,2025-08-28,Editorial: Can Candidate C sustain growth?
+Candidate A,news,2025-08-28,Editorial: Can Candidate C sustain growth?
+Candidate A,news,2025-08-28,Candidate B criticized for policy delays
+Candidate B,news,2025-08-28,Analysts praise transparency push by Candidate A
+Candidate B,news,2025-08-28,Editorial: Can Candidate C sustain growth?
+Candidate B,news,2025-08-28,Editorial: Can Candidate C sustain growth?
+Candidate B,news,2025-08-28,Candidate C gains momentum after debate
+Candidate B,news,2025-08-28,Analysts praise transparency push by Candidate A
+Candidate C,news,2025-08-28,Candidate A promises economic reforms in Lusaka rally
+Candidate C,news,2025-08-28,Candidate B criticized for policy delays
+Candidate C,news,2025-08-28,Candidate B criticized for policy delays
+Candidate C,news,2025-08-28,Candidate A promises economic reforms in Lusaka rally
+Candidate C,news,2025-08-28,Candidate C gains momentum after debate
+Candidate C,news,2025-08-28,Candidate A promises economic reforms in Lusaka rally
+Candidate A,news,2025-09-04,Debate sparks social media buzz for Candidate B
+Candidate A,news,2025-09-04,Candidate B criticized for policy delays
+Candidate A,news,2025-09-04,Candidate A promises economic reforms in Lusaka rally
+Candidate A,news,2025-09-04,Candidate A promises economic reforms in Lusaka rally
+Candidate B,news,2025-09-04,Candidate B criticized for policy delays
+Candidate B,news,2025-09-04,Candidate A promises economic reforms in Lusaka rally
+Candidate B,news,2025-09-04,Candidate A promises economic reforms in Lusaka rally
+Candidate C,news,2025-09-04,Candidate A promises economic reforms in Lusaka rally
+Candidate C,news,2025-09-04,Debate sparks social media buzz for Candidate B
+Candidate C,news,2025-09-04,Candidate B criticized for policy delays
+Candidate C,news,2025-09-04,Candidate C gains momentum after debate
+Candidate C,news,2025-09-04,Editorial: Can Candidate C sustain growth?
+Candidate A,news,2025-09-11,Candidate B criticized for policy delays
+Candidate A,news,2025-09-11,Debate sparks social media buzz for Candidate B
+Candidate A,news,2025-09-11,Candidate B criticized for policy delays
+Candidate A,news,2025-09-11,Editorial: Can Candidate C sustain growth?
+Candidate A,news,2025-09-11,Debate sparks social media buzz for Candidate B
+Candidate A,news,2025-09-11,Debate sparks social media buzz for Candidate B
+Candidate B,news,2025-09-11,Candidate B criticized for policy delays
+Candidate B,news,2025-09-11,Analysts praise transparency push by Candidate A
+Candidate B,news,2025-09-11,Analysts praise transparency push by Candidate A
+Candidate B,news,2025-09-11,Candidate B criticized for policy delays
+Candidate B,news,2025-09-11,Candidate A promises economic reforms in Lusaka rally
+Candidate B,news,2025-09-11,Candidate A promises economic reforms in Lusaka rally
+Candidate C,news,2025-09-11,Candidate C gains momentum after debate
+Candidate C,news,2025-09-11,Analysts praise transparency push by Candidate A
+Candidate C,news,2025-09-11,Analysts praise transparency push by Candidate A
+Candidate C,news,2025-09-11,Analysts praise transparency push by Candidate A
+Candidate C,news,2025-09-11,Editorial: Can Candidate C sustain growth?
+Candidate C,news,2025-09-11,Candidate A promises economic reforms in Lusaka rally
+Candidate A,news,2025-09-18,Candidate A promises economic reforms in Lusaka rally
+Candidate A,news,2025-09-18,Analysts praise transparency push by Candidate A
+Candidate A,news,2025-09-18,Editorial: Can Candidate C sustain growth?
+Candidate B,news,2025-09-18,Candidate A promises economic reforms in Lusaka rally
+Candidate B,news,2025-09-18,Candidate B criticized for policy delays
+Candidate B,news,2025-09-18,Candidate B criticized for policy delays
+Candidate B,news,2025-09-18,Candidate B criticized for policy delays
+Candidate B,news,2025-09-18,Debate sparks social media buzz for Candidate B
+Candidate C,news,2025-09-18,Candidate B criticized for policy delays
+Candidate C,news,2025-09-18,Analysts praise transparency push by Candidate A
+Candidate C,news,2025-09-18,Candidate B criticized for policy delays
+Candidate C,news,2025-09-18,Candidate C gains momentum after debate
+Candidate C,news,2025-09-18,Analysts praise transparency push by Candidate A
+Candidate C,news,2025-09-18,Candidate B criticized for policy delays
+Candidate A,news,2025-09-25,Analysts praise transparency push by Candidate A
+Candidate A,news,2025-09-25,Debate sparks social media buzz for Candidate B
+Candidate A,news,2025-09-25,Candidate A promises economic reforms in Lusaka rally
+Candidate B,news,2025-09-25,Editorial: Can Candidate C sustain growth?
+Candidate B,news,2025-09-25,Debate sparks social media buzz for Candidate B
+Candidate B,news,2025-09-25,Candidate A promises economic reforms in Lusaka rally
+Candidate C,news,2025-09-25,Candidate B criticized for policy delays
+Candidate C,news,2025-09-25,Candidate B criticized for policy delays
+Candidate C,news,2025-09-25,Analysts praise transparency push by Candidate A
+Candidate A,news,2025-10-02,Analysts praise transparency push by Candidate A
+Candidate A,news,2025-10-02,Candidate B criticized for policy delays
+Candidate A,news,2025-10-02,Analysts praise transparency push by Candidate A
+Candidate A,news,2025-10-02,Candidate A promises economic reforms in Lusaka rally
+Candidate A,news,2025-10-02,Candidate B criticized for policy delays
+Candidate A,news,2025-10-02,Analysts praise transparency push by Candidate A
+Candidate B,news,2025-10-02,Analysts praise transparency push by Candidate A
+Candidate B,news,2025-10-02,Candidate C gains momentum after debate
+Candidate B,news,2025-10-02,Analysts praise transparency push by Candidate A
+Candidate C,news,2025-10-02,Analysts praise transparency push by Candidate A
+Candidate C,news,2025-10-02,Editorial: Can Candidate C sustain growth?
+Candidate C,news,2025-10-02,Editorial: Can Candidate C sustain growth?
+Candidate C,news,2025-10-02,Debate sparks social media buzz for Candidate B
+Candidate C,news,2025-10-02,Editorial: Can Candidate C sustain growth?
+Candidate A,news,2025-10-09,Candidate B criticized for policy delays
+Candidate A,news,2025-10-09,Candidate B criticized for policy delays
+Candidate A,news,2025-10-09,Candidate C gains momentum after debate
+Candidate A,news,2025-10-09,Candidate B criticized for policy delays
+Candidate A,news,2025-10-09,Candidate A promises economic reforms in Lusaka rally
+Candidate A,news,2025-10-09,Debate sparks social media buzz for Candidate B
+Candidate B,news,2025-10-09,Editorial: Can Candidate C sustain growth?
+Candidate B,news,2025-10-09,Candidate C gains momentum after debate
+Candidate B,news,2025-10-09,Candidate A promises economic reforms in Lusaka rally
+Candidate C,news,2025-10-09,Debate sparks social media buzz for Candidate B
+Candidate C,news,2025-10-09,Analysts praise transparency push by Candidate A
+Candidate C,news,2025-10-09,Debate sparks social media buzz for Candidate B
+Candidate A,news,2025-10-16,Candidate A promises economic reforms in Lusaka rally
+Candidate A,news,2025-10-16,Debate sparks social media buzz for Candidate B
+Candidate A,news,2025-10-16,Candidate A promises economic reforms in Lusaka rally
+Candidate A,news,2025-10-16,Candidate B criticized for policy delays
+Candidate B,news,2025-10-16,Debate sparks social media buzz for Candidate B
+Candidate B,news,2025-10-16,Candidate A promises economic reforms in Lusaka rally
+Candidate B,news,2025-10-16,Editorial: Can Candidate C sustain growth?
+Candidate C,news,2025-10-16,Analysts praise transparency push by Candidate A
+Candidate C,news,2025-10-16,Candidate A promises economic reforms in Lusaka rally
+Candidate C,news,2025-10-16,Debate sparks social media buzz for Candidate B
+Candidate C,news,2025-10-16,Candidate B criticized for policy delays

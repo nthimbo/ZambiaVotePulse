@@ -1,0 +1,26 @@
+name: Weekly ZambiaVotePulse Mock Pipeline
+on:
+  schedule:
+    - cron: '0 6 * * 1'   # Mondays 06:00 UTC
+  workflow_dispatch:
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          python data_pipeline/google_trends_scraper.py --mock
+          python data_pipeline/news_scraper.py --mock
+          python data_pipeline/twitter_scraper.py --mock
+          python sentiment_analysis/vader_sentiment.py --mock
+          python forecasting/prophet_model.py --mock
+      - uses: actions/upload-artifact@v4
+        with:
+          name: processed
+          path: data/processed/**
